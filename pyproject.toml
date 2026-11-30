@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soneboost-api"
+version = "0.1.0"
+description = "Official Python client for the SoneBoost REST API v2 with Idempotency-Key support."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+  { name = "SoneBoost Studio", email = "support@soneboost.com" }
+]
+keywords = ["soneboost", "smm", "api", "rest-client", "automation"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+dependencies = [
+  "requests>=2.28.0",
+]
+
+[project.urls]
+Homepage = "https://soneboost.com"
+Documentation = "https://github.com/SoneBoost-Studio/soneboost-api/blob/main/API_SETUP_GUIDE.md"
+Repository = "https://github.com/SoneBoost-Studio/soneboost-api"
+Issues = "https://github.com/SoneBoost-Studio/soneboost-api/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["soneboost_api*"]
